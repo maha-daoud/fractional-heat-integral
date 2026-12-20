@@ -1,0 +1,8 @@
+Python/C++ cross-validation (64 radial elements, 2001 time samples)
+s | max transient difference | max stationary difference | difference in stationary relative mass-norm diagnostic
+0.2 | 4.962697e-14 | 1.731948e-14 | 3.144186e-17
+0.4 | 2.542411e-14 | 1.654232e-14 | 3.805251e-15
+0.6 | 3.358425e-14 | 3.197442e-14 | 3.786576e-17
+0.8 | 1.995626e-13 | 2.036149e-13 | 2.352159e-13
+1.0 | 3.302913e-15 | 7.244205e-15 | 1.162671e-14
+All cross-language checks passed (absolute tolerance 1e-8).
