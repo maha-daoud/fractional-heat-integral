@@ -82,19 +82,19 @@ For $s=1$, the standard radial Dirichlet stiffness matrix is assembled instead o
 
 ### Spatio-Temporal Evolution
 
-![Fractional diffusion](results/forced_diffusion_3d.gif)
+![Fractional diffusion](Results/forced_diffusion_3d.gif)
 
 Evolution of the approximate solutions on a common vertical and color scale.
 
 ### Comparison of Solution Profiles
 
-![Solution profiles](results/forced_diffusion_profiles.gif)
+![Solution profiles](Results/forced_diffusion_profiles.gif)
 
 Comparison of the solution profiles along y = 0, highlighting the effect of the fractional order on the amplitude and spatial behavior of the solution.
 
 ### Normalized Solutions
 
-![Normalized solutions](results/forced_diffusion_3d_normalized.gif)
+![Normalized solutions](Results/forced_diffusion_3d_normalized.gif)
 
 The solutions are divided by their respective exact stationary central values to illustrate their relative progress towards equilibrium. This is not a comparison of absolute amplitudes.
 
@@ -134,7 +134,7 @@ Run the simulation and visualization script:
 python fractional_heat_integral.py
 ```
 
-The radial solver is implemented in `radial_fem.py`. The generated GIFs, PNG figures and validation data are saved in `Results/`.
+The radial solver is implemented in `radial_fem.py`. The generated GIFs, PNG figures and validation data are saved in `results/`.
 
 ### MATLAB
 
