@@ -1,7 +1,7 @@
 
 # Fractional Heat Equation — Integral Fractional Laplacian
 
-This repository presents numerical simulations of a forced fractional heat equation involving the integral Dirichlet fractional Laplacian on the unit disk.
+In this repository, we present numerical simulations of a forced fractional heat equation involving the integral Dirichlet fractional Laplacian on the unit disk.
 
 The objective is to investigate the influence of the fractional order on the evolution of the solution towards its stationary state.
 
@@ -25,7 +25,7 @@ where
 
 ```math
 \Omega=\{x\in\mathbb{R}^2:\ |x|<1\},
-\qquad 0<s<1.
+\quad 0 < s < 1.
 ```
 
 For comparison, we also consider the classical heat equation corresponding to s = 1, with homogeneous Dirichlet boundary conditions.
