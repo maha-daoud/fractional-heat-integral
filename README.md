@@ -1,5 +1,5 @@
 
-# Fractional Heat Equation — Integral Fractional Laplacian
+# Fractional Heat Equation - Integral Fractional Laplacian
 
 In this repository, we present numerical simulations of a forced fractional heat equation involving the integral Dirichlet fractional Laplacian on the unit disk.
 
@@ -224,19 +224,19 @@ For analytical formulas involving the fractional Laplacian of power functions:
 
 **B. Dyda.**  
 [Fractional Calculus for Power Functions and Eigenvalues of the Fractional Laplacian](https://doi.org/10.2478/s13540-012-0038-8).  
-*Fractional Calculus and Applied Analysis*, 15(4), 536–555, 2012.
+*Fractional Calculus and Applied Analysis*, 15(4), 536-555, 2012.
 
 For a general two-dimensional finite element implementation on triangular meshes:
 
 **G. Acosta, F. M. Bersetche and J. P. Borthagaray.**  
 [A Short FE Implementation for a 2D Homogeneous Dirichlet Problem of a Fractional Laplacian](https://doi.org/10.1016/j.camwa.2017.05.026).  
-*Computers & Mathematics with Applications*, 74(4), 784–816, 2017.
+*Computers & Mathematics with Applications*, 74(4), 784-816, 2017.
 
 For further details on the different realizations of the fractional Laplacian on bounded domains and their mathematical properties, see our survey:
 
 **M. Daoud and E.-H. Laamri.**  
 [Fractional Laplacians: A Short Survey](https://doi.org/10.3934/dcdss.2021027).  
-*Discrete and Continuous Dynamical Systems – S*, 15(1), 95–116, 2022.
+*Discrete and Continuous Dynamical Systems - S*, 15(1), 95-116, 2022.
 
 ## Author
 
