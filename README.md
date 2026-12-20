@@ -1,4 +1,4 @@
-# Fractional Heat Equation — Integral Fractional Laplacian
+# Fractional Heat Equation - Integral Fractional Laplacian
 
 In this repository, we present finite element simulations of a forced fractional heat equation on the unit disk, investigating the influence of the fractional order on the evolution towards a stationary state.
 
@@ -187,7 +187,7 @@ For a broader overview of the different realizations of the fractional Laplacian
 
 **M. Daoud and E.-H. Laamri.**  
 [Fractional Laplacians: A Short Survey](https://doi.org/10.3934/dcdss.2021027).  
-*Discrete and Continuous Dynamical Systems – S*, 15(1), 95–116, 2022.
+*Discrete and Continuous Dynamical Systems - S*, 15(1), 95–116, 2022.
 
 ## Author
 
