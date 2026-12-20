@@ -134,7 +134,7 @@ Run the simulation and visualization script:
 python fractional_heat_integral.py
 ```
 
-The radial solver is implemented in `radial_fem.py`. The generated GIFs, PNG figures and validation data are saved in `results/`.
+The radial solver is implemented in `radial_fem.py`. The generated GIFs, PNG figures and validation data are saved in `Results/`.
 
 ### MATLAB
 
