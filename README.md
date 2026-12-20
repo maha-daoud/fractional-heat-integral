@@ -3,7 +3,9 @@
 
 In this repository, we present numerical simulations of a forced fractional heat equation involving the integral Dirichlet fractional Laplacian on the unit disk.
 
-The objective is to investigate the influence of the fractional order on the evolution of the solution towards its stationary state.
+The objective is to investigate the influence of the fractional order on the evolution of the solution towards its stationary state. 
+
+The numerical methods are implemented in Python, MATLAB and C++.
 
 ## Mathematical Model
 
@@ -118,6 +120,7 @@ Comparison of the solution profiles along y = 0, illustrating the influence of t
 
 The solutions are normalized by their respective exact stationary values at the center of the disk, allowing a comparison of their relative evolution towards equilibrium.
 
+
 ## Numerical Validation
 
 The exact stationary solution is given by
@@ -136,9 +139,19 @@ The validation includes:
 - Recovery of the zero initial condition.
 - Numerical positivity.
 - Evolution of the solution towards equilibrium.
-- Comparison with the nodal interpolant of the exact stationary solution.
+- Comparison with the nodal interpolant of the exact stationary solution in the discrete mass norm.
 
-Numerical diagnostics are available in `results/validation.txt`.
+Numerical diagnostics are available in
+[validation.txt](results/validation.txt).
+
+### Python/C++ Cross-Validation
+
+The Python and C++ implementations have been independently tested for all five fractional orders.
+
+The numerical solutions were compared at all 65 radial nodes and 2001 time samples. The maximum absolute difference between the two implementations is approximately 2 × 10⁻¹³.
+
+Detailed cross-validation results are available in
+[cpp_python_validation.txt](results/cpp_python_validation.txt).
 
 ## Reproducing the Simulations
 
@@ -147,7 +160,7 @@ Numerical diagnostics are available in `results/validation.txt`.
 Install the required libraries:
 
 ```bash
-python -m pip install numpy scipy matplotlib pillow
+python -m pip install -r requirements.txt
 ```
 
 Run the script:
@@ -170,7 +183,40 @@ fractional_heat_integral
 
 The generated figures and animations are saved in the `results_matlab` directory.
 
-The supplied numerical results were generated using Python. The MATLAB implementation has not yet been executed in MATLAB.
+### C++
+
+A standalone C++17 implementation is provided for the assembly of the finite element matrices, Cholesky factorization and time integration.
+
+No external C++ library is required.
+
+Compile the code:
+
+```bash
+g++ -std=c++17 -O3 fractional_heat_integral.cpp -o fractional_heat_integral
+```
+
+Run the executable:
+
+```bash
+./fractional_heat_integral
+```
+
+The numerical solutions and validation diagnostics are exported as CSV files in the `results_cpp` directory.
+
+To reproduce the comparison between Python and C++, run:
+
+```bash
+python compare_cpp_python.py
+```
+
+### Implementation Status
+
+The Python and C++ implementations have been successfully executed and numerically cross-validated.
+
+The supplied figures and animations were generated using Python.
+
+The MATLAB implementation has not yet been executed in MATLAB.
+
 
 ## References
 
