@@ -115,8 +115,8 @@ The stationary numerical solution is compared with the nodal interpolant of this
 
 The Python and C++ implementations were independently executed for all five orders. Their solutions were compared at every one of the 2001 time samples and all 65 radial nodes. The maximum absolute transient difference was below 2.0 × 10⁻¹³.
 
-- [Stationary and transient diagnostics](results/validation.txt)
-- [Python/C++ cross-validation](results/cpp_python_validation.txt)
+- [Stationary and transient diagnostics](Results/validation.txt)
+- [Python/C++ cross-validation](Results/cpp_python_validation.txt)
 
 ## Reproducing the Simulations
 
