@@ -144,7 +144,7 @@ From the repository folder in MATLAB, run:
 fractional_heat_integral
 ```
 
-The script assembles the radial finite element matrices and generates the figures and animations in `results_matlab/`. A recent MATLAB release with `tiledlayout` and `clim` is required. The MATLAB implementation has not yet been executed in MATLAB.
+The script assembles the radial finite element matrices and generates the figures and animations in `results_matlab/`. A recent MATLAB release with `tiledlayout` and `clim` is required. 
 
 ### C++
 
